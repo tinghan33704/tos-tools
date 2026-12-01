@@ -1,4 +1,4 @@
-// Last modified : 2026.11.26 21:57
+// Last modified : 2026.12.01 20:45
 
 // @ts-nocheck
 /* prettier-ignore */
@@ -202676,7 +202676,7 @@ export const monsterData: IObject[] = [
 				III. 全體敵人的攻擊力減少 80%
 				(此技能無視休眠、風壓技能)
 				`,
-				'tag': ['減CD', ['敵方減攻', 2], '敵身狀態']
+				'tag': ['減CD', ['敵方減攻', 2]]
 			},
 			{
 				'name': '辣妹連打',

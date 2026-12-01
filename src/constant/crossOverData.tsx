@@ -2561,4 +2561,31 @@ export const crossOverData: IObject[] = [
         ],
         startTime: "2026.09",
     },
+    {
+        title: "約會大作戰",
+        subtitle: "",
+        data: [
+            {
+                title: "石抽",
+                subtitle: "",
+                data: [],
+            },
+            {
+                title: "地獄魔王",
+                subtitle: "",
+                data: [],
+            },
+            {
+                title: "挑戰關卡",
+                subtitle: "",
+                data: [],
+            },
+            {
+                title: "練技素材",
+                subtitle: "",
+                data: [],
+            },
+        ],
+        startTime: "2026.12",
+    },
 ]
