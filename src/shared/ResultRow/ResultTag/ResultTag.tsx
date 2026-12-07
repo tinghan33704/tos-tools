@@ -3,6 +3,7 @@ import _ from "lodash"
 import { Col, Row } from "react-bootstrap"
 import { faXmark } from "@fortawesome/free-solid-svg-icons"
 
+import { tagDisplayName } from "src/constant/filterConstants"
 import Icon from "src/utilities/Icon"
 
 import "./style.scss"
@@ -31,7 +32,12 @@ const ResultTag: React.FC<IResultTagProps> = (props) => {
     } = searchParam
 
     const renderTag = useCallback(
-        (type: string, text: string, subText: string = "") => {
+        (
+            type: string,
+            text: string,
+            subText: string = "",
+            displayText?: string,
+        ) => {
             const isExcluded = type === "excluded-function"
             return (
                 <Col xs={6} sm={3} className='tag-wrapper'>
@@ -41,7 +47,7 @@ const ResultTag: React.FC<IResultTagProps> = (props) => {
                             subText?.length ? ` (${subText})` : ""
                         }`}
                     >
-                        {text}
+                        {displayText ?? text}
                         {subText && (
                             <span className='tag-subtext'>({subText})</span>
                         )}
@@ -82,7 +88,9 @@ const ResultTag: React.FC<IResultTagProps> = (props) => {
             )}
             {mode?.map((item: string) => renderTag("mode", item))}
             {activate?.map((item: string) => renderTag("activate", item))}
-            {tag?.map((item: string) => renderTag("tag", item))}
+            {tag?.map((item: string) =>
+                renderTag("tag", item, "", tagDisplayName?.[item]),
+            )}
             {attribute?.map((item: string) =>
                 renderTag("attribute", `${item}屬性`),
             )}

@@ -2567,23 +2567,33 @@ export const crossOverData: IObject[] = [
         data: [
             {
                 title: "石抽",
-                subtitle: "",
-                data: [],
+                subtitle: "靈波反應確認！",
+                data: [11327, 11330, 11324, 11326, 11323, 11325, 11328, 11329],
             },
             {
                 title: "地獄魔王",
                 subtitle: "",
-                data: [],
+                data: [11335, 11345],
             },
             {
                 title: "挑戰關卡",
                 subtitle: "",
-                data: [],
+                data: [11333, 11334],
+            },
+            {
+                title: "全齊獎",
+                subtitle: "",
+                data: [11331],
+            },
+            {
+                title: "收集任務",
+                subtitle: "",
+                data: [11332],
             },
             {
                 title: "練技素材",
                 subtitle: "",
-                data: [],
+                data: [11348],
             },
         ],
         startTime: "2026.12",

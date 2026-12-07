@@ -14,6 +14,7 @@ export interface IFilterButtonProps {
     group: string
     index: number
     text: string
+    displayText?: string
     suffix?: string
     selectedData?: string[]
     toggleButton?: (type: string, text: string, value: boolean) => void
@@ -32,6 +33,7 @@ const FilterButton: React.FC<IFilterButtonProps> = (props) => {
         group,
         index,
         text,
+        displayText,
         suffix = "",
         checked,
         callback,
@@ -178,7 +180,7 @@ const FilterButton: React.FC<IFilterButtonProps> = (props) => {
             >
                 <AutoTextSize className='content-wrapper' maxFontSizePx={20}>
                     {buttonIcon}
-                    {text}
+                    {displayText ?? text}
                     {suffix}
                 </AutoTextSize>
                 {buttonExcluded && (

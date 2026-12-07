@@ -2,7 +2,7 @@ import React from "react"
 import { Row } from "react-bootstrap"
 import LazyLoad from "src/utilities/LazyLoad"
 
-import { skillAlias } from "src/constant/filterConstants"
+import { skillAlias, tagDisplayName } from "src/constant/filterConstants"
 import FilterButton from "../FilterButton/FilterButton"
 
 import "./style.scss"
@@ -94,6 +94,7 @@ const FilterButtonGroup: React.FC<IFilterButtonGroupProps> = (props) => {
                                                 group={type}
                                                 index={curIndex++}
                                                 text={`${data}${btnSuffix}`}
+                                                displayText={tagDisplayName?.[data]}
                                                 key={`${type}_${data}`}
                                                 selectedData={selectedData}
                                                 toggleButton={toggleButton}
@@ -119,6 +120,7 @@ const FilterButtonGroup: React.FC<IFilterButtonGroupProps> = (props) => {
                                             group={type}
                                             index={curIndex++}
                                             text={`${data}${btnSuffix}`}
+                                            displayText={tagDisplayName?.[data]}
                                             key={`${type}_${data}`}
                                             selectedData={selectedData}
                                             toggleButton={toggleButton}
@@ -138,6 +140,7 @@ const FilterButtonGroup: React.FC<IFilterButtonGroupProps> = (props) => {
                             group={type}
                             index={curIndex++}
                             text={`${group}${btnSuffix}`}
+                            displayText={tagDisplayName?.[group]}
                             key={`${type}_${group}`}
                             selectedData={selectedData}
                             toggleButton={toggleButton}
