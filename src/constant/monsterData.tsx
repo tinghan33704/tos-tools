@@ -1,4 +1,4 @@
-// Last modified : 2026.12.09 00:37
+// Last modified : 2026.12.09 00:52
 
 // @ts-nocheck
 /* prettier-ignore */
@@ -242236,7 +242236,7 @@ export const monsterData: IObject[] = [
     },
     {
         'id': 11336,
-        'name': '',
+        'name': '魔女 ‧ 七罪',
         'attribute': '',
         'race': '',
         'star': 0,
@@ -242262,7 +242262,7 @@ export const monsterData: IObject[] = [
     },
     {
         'id': 11337,
-        'name': '',
+        'name': '成熟魔女 ‧ 七罪',
         'attribute': '',
         'race': '',
         'star': 0,
@@ -242340,7 +242340,7 @@ export const monsterData: IObject[] = [
     },
     {
         'id': 11340,
-        'name': '',
+        'name': '反轉靈裝 ‧ 鳶一折紙',
         'attribute': '',
         'race': '',
         'star': 0,
