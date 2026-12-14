@@ -1,4 +1,4 @@
-// Last modified : 2026.12.10 20:15
+// Last modified : 2026.12.14 20:32
 
 // @ts-nocheck
 /* prettier-ignore */
@@ -9138,7 +9138,7 @@ export const armedCraftData: IObject[] = [
             '龍刃': 5934,
             '龍丸': 5935
         },
-        'monster': [11339],
+        'monster': [11339, 11345],
         'star': 3,
         'charge': '消除符石',
         'add_hp': 10,
