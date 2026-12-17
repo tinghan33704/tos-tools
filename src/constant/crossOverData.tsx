@@ -2573,12 +2573,17 @@ export const crossOverData: IObject[] = [
             {
                 title: "地獄魔王",
                 subtitle: "",
-                data: [11340, 11335, 11345],
+                data: [11335, 11340, 11341, 11345],
             },
             {
                 title: "挑戰關卡",
                 subtitle: "",
-                data: [11333, 11334, 11336, 11339],
+                data: [11333, 11334, 11336, 11339, 11342],
+            },
+            {
+                title: "討伐戰",
+                subtitle: "",
+                data: [11343],
             },
             {
                 title: "全齊獎",
