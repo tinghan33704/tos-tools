@@ -1,4 +1,4 @@
-// Last modified : 2026.12.24 19:31
+// Last modified : 2026.12.29 00:15
 
 // @ts-nocheck
 /* prettier-ignore */
@@ -243747,7 +243747,7 @@ export const monsterData: IObject[] = [
 		],
         'maxLevel': 99,
         'maxSkill': 12,
-        'maxRefine': 0,
+        'maxRefine': 4,
         'version': 'v2026.70'
     },
     {
