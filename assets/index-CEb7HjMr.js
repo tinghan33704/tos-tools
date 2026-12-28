@@ -78277,7 +78277,7 @@ function print() { __p += __j.call(arguments, '') }
 				
 				▋ ≥200
 				⇒ 符石消除階段後，該成員進入 2 回合「暴怒」狀態
-				`,activate:`以 ≥3 個【精靈】角色作成員`,skill_tag:[`增加Combo`,`增攻`,`其他減CD`,`其他回EP`,`暴怒狀態`],activate_tag:[`指定成員`],relative:[`精靈 (約會大作戰)`]}],maxLevel:99,maxSkill:12,maxRefine:0,version:`v2026.70`},{id:11348,name:`邦德斯基`,attribute:`光`,race:`強化素材`,star:6,monsterTag:[`約會大作戰`,`素材`],crossOver:!0,skill:[{name:`沒有技能`,type:`normal`,charge:`CD`,num:0,description:`沒有技能`,tag:[]}],teamSkill:[{description:`
+				`,activate:`以 ≥3 個【精靈】角色作成員`,skill_tag:[`增加Combo`,`增攻`,`其他減CD`,`其他回EP`,`暴怒狀態`],activate_tag:[`指定成員`],relative:[`精靈 (約會大作戰)`]}],maxLevel:99,maxSkill:12,maxRefine:4,version:`v2026.70`},{id:11348,name:`邦德斯基`,attribute:`光`,race:`強化素材`,star:6,monsterTag:[`約會大作戰`,`素材`],crossOver:!0,skill:[{name:`沒有技能`,type:`normal`,charge:`CD`,num:0,description:`沒有技能`,tag:[]}],teamSkill:[{description:`
 				◆【精靈】成員擁有「攻略」
 				
 				◆ 發動「攻略」時，根據自身「心動值」數量，獲得以下效果：
